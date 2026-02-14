@@ -1,4 +1,4 @@
-# diff-quiz
+# Codebase Academy
 
 
-Agent skill vibe coded from https://github.com/tidewave-ai/pr-quiz
+pr-quiz: Agent skill vibe coded from https://github.com/tidewave-ai/pr-quiz
